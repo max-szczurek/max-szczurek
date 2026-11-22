@@ -28,6 +28,6 @@ Closed source, so there is no repo to link. Happy to talk about them:
 
 Most of my work lives in employer and client repos, so the public repos above are only a small sample.
 
-🎸 Off the clock, I used to play Chicago stages, and I'm still a creative at heart.
+🎸 Off the clock, I rock your socks off!
 
 📫 [LinkedIn](https://www.linkedin.com/in/max-szczurek-b211a077) · [fastmatch.ai](https://fastmatch.ai)
