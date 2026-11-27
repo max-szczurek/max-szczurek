@@ -12,7 +12,9 @@ At Stratus, I built connected systems for field service, manufacturing, dispatch
 
 I worked with dispatchers, technicians, shop-floor staff, project managers, and leadership as we built those workflows. I worked alongside the shop manager to barcode raw materials for cycle counting, and we added a Wi-Fi camera option because a tablet was awkward to carry in an aerial lift. I built the databases, APIs, and synchronization behind the mobile systems, along with logging, remote diagnostics, and ways to recover data from devices. Some of those applications stayed in production for more than a decade.
 
-At TAM, I built a public API so partners could integrate with the retail and admissions platform that museums, zoos, and other cultural institutions already relied on. I've also modernized enterprise applications and connected desktop software to cloud services. I still design systems and read, review, and write production code while leading teams.
+At TAM, I worked on the retail and admissions platform used by museums, zoos, and other cultural institutions. The dining app’s business logic was tied to its original UI, so I built a shared interface that let the existing app and a new WPF self-service kiosk use that logic. I also worked on two-way synchronization with Blackbaud Raiser’s Edge NXT, architected the mobile point-of-sale app and its supporting API and cloud infrastructure, and built a separate public API for partner integrations.
+
+I've also modernized enterprise applications and connected desktop software to cloud services. I still design systems and read, review, and write production code while leading teams.
 
 ## Public repos
 
