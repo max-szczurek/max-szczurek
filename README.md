@@ -1,48 +1,45 @@
 # Hi, I'm Max 👋
 
-I'm a hands-on software architect and engineering leader in the Chicago suburbs. I've spent 18+ years building software and more than a decade leading teams, progressing from sole developer to Principal Engineer, Engineering Manager, VP of Software Engineering, and Director of Development. I still design systems, read, review, and write production code.
+I'm a hands-on software architect and engineering leader in the Chicago suburbs. I've spent 18+ years building software and more than a decade leading teams. The part I still enjoy most is getting to know the people who run a business, seeing how their work fits together, and building software that helps them do it.
 
-I like understanding how people actually work, finding the hard problems in their workflows, and building software around them. My background spans enterprise applications, manufacturing, field service, retail, SaaS, cloud infrastructure, and applied AI.
+I like owning a system end to end, from the data model and infrastructure to the applications people use every day. That includes testing the real workflows, making problems diagnosable, and giving the people who support the software a way to recover when something goes wrong.
 
 ## What I've built
 
-- **Field service software:** Native Android applications with offline synchronization, external Wi-Fi camera integration for crews working in aerial lift buckets, and touch-based photo annotation for measurements and installation notes. I reused drawing code from one of my own consumer apps. The field applications remained in production for over a decade.
-- **Lean manufacturing software:** Worked alongside a shop manager to barcode raw materials and simplify cycle counting, improving inventory accuracy and reducing manual effort. Built shop-floor labor tracking that allocated overlapping work intervals across jobs in the enterprise accounting and job-costing system.
-- **Enterprise platforms:** Consolidated legacy ERP applications, built operational and financial data warehouses, modernized .NET applications and Azure infrastructure, and designed secure public APIs for enterprise software.
-- **Windows interoperability:** Designed isolated worker-process and IPC architecture to connect modern desktop applications with legacy 32-bit Windows ODBC components.
-- **Applied AI and platform engineering:** Built reusable .NET infrastructure for multi-provider AI, identity, billing, messaging, storage, and communications, alongside products that combine LLMs with deterministic business rules, durable workflows, and human oversight.
+At Stratus, I built connected systems for field service, manufacturing, dispatch, project management, inventory, purchasing, accounting, and reporting. We brought legacy ERP applications together and connected web dispatch and offline Android apps to the same business workflows. Dispatchers could plan technicians' routes, crews could complete jobs and track truck inventory in the field, and the shop could count raw materials and allocate labor to production jobs. The data fed back into the ERP and reporting systems.
+
+I worked with dispatchers, technicians, shop-floor staff, project managers, and leadership as we built those workflows. I worked alongside the shop manager to barcode raw materials for cycle counting, and we added a Wi-Fi camera option because a tablet was awkward to carry in an aerial lift. I built the databases, APIs, and synchronization behind the mobile systems, along with logging, remote diagnostics, and ways to recover data from devices. Some of those applications stayed in production for more than a decade.
+
+I've brought the same approach to modernizing enterprise applications, opening established platforms to partners through public APIs, and connecting desktop software to cloud services. I still design systems and read, review, and write production code while leading teams.
 
 ## Public repos
 
-A few projects you can explore here:
-
-- 🤖 **[AgentDock](https://github.com/max-szczurek/AgentDock):** Create Claude chat agents and embed them in websites. Supports skills, cited web search, MCP servers, and HTTP tools with approval for sensitive actions. ASP.NET Core on Azure.
-- 🎨 **[RandomWebpage](https://github.com/max-szczurek/RandomWebpage)** ([live at cassave.ai](https://cassave.ai)): A .NET 10 app where Claude Haiku designs a new page on every visit, using a random photo and its color palette.
-- 🔔 **[handbells](https://github.com/max-szczurek/handbells)** ([live](https://zealous-island-0bf9f3d10.4.azurestaticapps.net)): A browser trainer that turns songs into falling, color-coded notes for an eight-bell handbell set.
-- 🍝 **[manners-and-meatballs](https://github.com/max-szczurek/manners-and-meatballs)** ([live](https://www.mannersandmeatballs.com/)): A series of picture-clue word puzzles, built as a static site.
+- 🤖 **[AgentDock](https://github.com/max-szczurek/AgentDock)** lets you create Claude chat agents and embed them in websites. It supports skills, cited web search, MCP servers, and HTTP tools with approval for sensitive actions. Built with ASP.NET Core on Azure.
+- 🎨 **[RandomWebpage](https://github.com/max-szczurek/RandomWebpage)** ([live at cassave.ai](https://cassave.ai)) is a .NET 10 app where Claude Haiku designs a new page on every visit using a random photo and its color palette.
+- 🔔 **[handbells](https://github.com/max-szczurek/handbells)** ([live](https://zealous-island-0bf9f3d10.4.azurestaticapps.net)) is a browser trainer that turns songs into falling, color-coded notes for an eight-bell handbell set.
+- 🍝 **[manners-and-meatballs](https://github.com/max-szczurek/manners-and-meatballs)** ([live](https://www.mannersandmeatballs.com/)) is a series of picture-clue word puzzles, built as a static site.
 
 ## Independent products and consulting
 
-Most of these codebases are private, but I'm happy to discuss the engineering behind them.
+I use a shared .NET foundation across several of my own products. It handles identity, billing, messaging, storage, communications, and AI provider integrations so each product can focus on its own workflow.
 
-- 🔎 **[FastMatch.ai](https://fastmatch.ai):** An AI recruiting and applicant tracking platform with configurable evaluation criteria, multi-provider LLM scoring, document extraction, parallel and repeated evaluations, Azure Durable Functions, live progress updates, subscription billing, and REST/Zapier integrations.
-- **Engager:** AI research and business outreach automation with durable discovery workflows, adaptive search planning, persistent conversations, policy-constrained autonomous replies, human approvals, and meeting scheduling.
-- **Summarizer:** A configurable, multi-tenant AI workflow engine for extracting, analyzing, and reporting on data from APIs, spreadsheets, webhooks, and other sources, with scheduled and distributed execution.
-- **Cass Ave shared platform:** Reusable .NET libraries for AI provider abstraction, enterprise identity, Stripe billing and credit accounting, Azure messaging and storage, email, and SMS.
-- **CuteReceipts:** A cloud-based digital receipt platform with POS integration, structured receipt storage, email/SMS delivery, and hosted HTML/PDF receipts.
-- 🧩 **Agentic form builder** (client work): Natural-language instructions drive multi-step edits within an existing enterprise form editor.
-- 🛡️ **AI-assisted security assessment** (client work): Application and dependency analysis, vulnerability remediation, and engineering team coaching.
-- 🎮 **BeanZilla and Doodle Dawg:** Independently developed and published Android apps, each exceeding 250,000 downloads. I'm also working on a cross-platform .NET MAUI modernization of BeanZilla.
+- 🔎 **[FastMatch.ai](https://fastmatch.ai)** brings job applications, document processing, configurable evaluation, and applicant review together in an AI-assisted recruiting platform.
+- **Engager** brings research and outreach together in an AI-assisted workflow with durable execution, conversation history, and human approvals.
+- **Summarizer** runs configurable, scheduled workflows that bring data from different sources into automated analysis and reporting.
+- **CuteReceipts** connects point-of-sale systems to digital receipt storage and delivery.
+- 🎮 **BeanZilla and Doodle Dawg** are Android apps I developed and published. Each exceeded 250,000 downloads. I'm also working on a cross-platform .NET MAUI modernization of BeanZilla.
+
+My consulting work has included AI-enabled product development, application security, and engineering modernization.
 
 ## How I work with AI
 
-I began building software long before AI coding agents existed. I wrote much of FastMatch myself before adopting them; newer projects such as Engager make more extensive use of AI-assisted implementation. I retain ownership of the architecture, design decisions, and technical direction. The interesting part isn't generating code — it's deciding what to build, why, and how the pieces fit together.
+I wrote much of FastMatch myself before I started using coding agents. Engager's implementation was heavily AI-assisted, and I made the architectural decisions and set the technical direction. I use the tools to help build the software, and I own how the pieces fit together and how the result is reviewed and validated.
 
-**Stack:** C# / .NET · ASP.NET Core · Azure (Functions, Durable Functions, Container Apps, API Management, Service Bus, SignalR) · SQL Server · Android · .NET MAUI · Python · Semantic Kernel · Azure OpenAI · Claude · Gemini · GitHub Actions
+**Stack** · C# / .NET · ASP.NET Core · Azure (Functions, Durable Functions, Container Apps, API Management, Service Bus, SignalR) · SQL Server · Android · .NET MAUI · Python · Semantic Kernel · Azure OpenAI · Claude · Gemini · GitHub Actions
 
-**Certifications:** Azure AI Engineer Associate (AI-102)
+**Certification** · Azure AI Engineer Associate (AI-102)
 
-I have a degree in Human-Computer Interaction from DePaul University, and most of my work lives in employer, client, or private product repos. This profile is only a small sample.
+I have a degree in Human-Computer Interaction from DePaul University. Most of my work lives in employer, client, or private product repos, so what you see here is a small sample.
 
 🎸 Off the clock, I rock your socks off!
 
