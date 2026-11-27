@@ -4,13 +4,15 @@ I'm a hands-on software architect and engineering leader in the Chicago suburbs.
 
 I like owning a system end to end, from the data model and infrastructure to the applications people use every day. That includes testing the real workflows, making problems diagnosable, and giving the people who support the software a way to recover when something goes wrong.
 
-## What I've built
+## A few things I’ve built
+
+Most of my work lives in employer, client, or private product repos, so what you see here is a small sample.
 
 At Stratus, I built connected systems for field service, manufacturing, dispatch, project management, inventory, purchasing, accounting, and reporting. We brought legacy ERP applications together and connected web dispatch and offline Android apps to the same business workflows. Dispatchers could plan technicians' routes, crews could complete jobs and track truck inventory in the field, and the shop could count raw materials and allocate labor to production jobs. The data fed back into the ERP and reporting systems.
 
 I worked with dispatchers, technicians, shop-floor staff, project managers, and leadership as we built those workflows. I worked alongside the shop manager to barcode raw materials for cycle counting, and we added a Wi-Fi camera option because a tablet was awkward to carry in an aerial lift. I built the databases, APIs, and synchronization behind the mobile systems, along with logging, remote diagnostics, and ways to recover data from devices. Some of those applications stayed in production for more than a decade.
 
-I've brought the same approach to modernizing enterprise applications, opening established platforms to partners through public APIs, and connecting desktop software to cloud services. I still design systems and read, review, and write production code while leading teams.
+At TAM, I built a public API so partners could integrate with the retail and admissions platform that museums, zoos, and other cultural institutions already relied on. I've also modernized enterprise applications and connected desktop software to cloud services. I still design systems and read, review, and write production code while leading teams.
 
 ## Public repos
 
@@ -39,7 +41,7 @@ I wrote much of FastMatch myself before I started using coding agents. Engager's
 
 **Certification** · Azure AI Engineer Associate (AI-102)
 
-I have a degree in Human-Computer Interaction from DePaul University. Most of my work lives in employer, client, or private product repos, so what you see here is a small sample.
+I have a degree in Human-Computer Interaction from DePaul University.
 
 🎸 Off the clock, I rock your socks off!
 
