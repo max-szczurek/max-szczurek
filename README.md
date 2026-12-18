@@ -18,7 +18,7 @@ I've also modernized enterprise applications and connected desktop software to c
 
 ## Public repos
 
-- 🤖 **[AgentDock](https://github.com/max-szczurek/AgentDock)** lets you create Claude chat agents and embed them in websites. It supports skills, cited web search, MCP servers, and HTTP tools with approval for sensitive actions. Built with ASP.NET Core on Azure.
+- 🤖 **[AgentDock](https://github.com/max-szczurek/AgentDock)** is a .NET service I built to bring Claude into the applications people already use. In a warehouse app, a buyer can open a purchase order and ask “What’s still outstanding?” AgentDock uses the page context to identify the order and calls the app’s tools through MCP to check current quantities. The app controls which records the buyer can access and can keep its own chat history.
 - 🎨 **[RandomWebpage](https://github.com/max-szczurek/RandomWebpage)** ([live at cassave.ai](https://cassave.ai)) is a .NET 10 app where Claude Haiku designs a new page on every visit using a random photo and its color palette.
 - 🔔 **[handbells](https://github.com/max-szczurek/handbells)** ([live](https://zealous-island-0bf9f3d10.4.azurestaticapps.net)) is a browser trainer that turns songs into falling, color-coded notes for an eight-bell handbell set.
 - 🍝 **[manners-and-meatballs](https://github.com/max-szczurek/manners-and-meatballs)** ([live](https://www.mannersandmeatballs.com/)) is a series of picture-clue word puzzles, built as a static site.
